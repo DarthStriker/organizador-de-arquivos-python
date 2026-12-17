@@ -1,0 +1,10 @@
+# arquivos gerados pelo organizador ao rodar
+.organizador_log.json
+.organizador_hashes.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
